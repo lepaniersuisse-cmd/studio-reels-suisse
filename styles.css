@@ -472,6 +472,30 @@ a:hover { color: var(--storea); }
 .offer .body p { margin: 0 0 0.7rem; }
 .offer .body p:last-child { margin-bottom: 0; }
 
+.scope {
+  display: grid;
+  gap: 0.85rem 2rem;
+  margin: 0.85rem 0 0.7rem;
+}
+@media (min-width: 720px) {
+  .scope--split { grid-template-columns: 1fr 1fr; }
+}
+.scope h4 {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+.scope ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+.scope li {
+  margin: 0 0 0.28rem;
+  color: var(--encre);
+}
+.scope li:last-child { margin-bottom: 0; }
+
 /* Process sequence */
 .steps {
   list-style: none;
@@ -633,6 +657,14 @@ a:hover { color: var(--storea); }
   font-family: var(--font-sans);
   font-weight: 700;
   font-size: 1.2rem;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+.prose h3 {
+  margin: 1.15rem 0 0.4rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 1.05rem;
   letter-spacing: 0;
   line-height: 1.3;
 }
