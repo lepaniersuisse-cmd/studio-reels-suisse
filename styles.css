@@ -748,3 +748,21 @@ a:hover { color: var(--storea); }
   text-decoration: none;
 }
 .nav a.lang-switch:hover { text-decoration: none; background: rgba(20, 36, 30, 0.08); }
+
+/* Exemple de montage */
+.demo { display: grid; gap: 1.75rem 3rem; align-items: center; }
+.demo__video { margin: 0; justify-self: center; width: min(100%, 20rem); }
+.demo__video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  background: var(--sapin-profond);
+  border: 1px solid #c4a14a;
+  border-radius: 1rem;
+}
+.demo__video figcaption { margin-top: 0.6rem; font-size: 0.9rem; color: var(--muted); }
+.demo__note { margin: 0; max-width: 40rem; color: var(--muted); font-size: 0.95rem; }
+@media (min-width: 800px) {
+  .demo { grid-template-columns: 1fr minmax(16rem, 20rem); }
+}
