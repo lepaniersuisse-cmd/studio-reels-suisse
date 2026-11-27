@@ -692,6 +692,12 @@ a:hover { color: var(--storea); }
   align-items: baseline;
 }
 
+.site-footer p {
+  margin: 0;
+  line-height: 1.45;
+  max-width: 28rem;
+}
+
 .foot-links {
   display: flex;
   flex-wrap: wrap;
