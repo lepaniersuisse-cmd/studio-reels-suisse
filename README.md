@@ -1,17 +1,38 @@
 # Studio Reels Suisse
 
-Site vitrine d’une page pour Studio Reels Suisse (Tavannes, Suisse).
+Site vitrine (français et anglais) de Studio Reels Suisse, à Tavannes, Suisse.
 
 - URL publique : https://lepaniersuisse-cmd.github.io/studio-reels-suisse/
 - Hébergement : GitHub Pages (gratuit), dépôt public `lepaniersuisse-cmd/studio-reels-suisse`
 - Aucun traceur, polices auto-hébergées, pas de nom de domaine payant
 
-## Contenu
+## Offres
 
-Les pages légales (CGV, remboursement, confidentialité, mentions légales) sont des brouillons à faire relire par Didier Jean avant de les considérer comme définitifs. Elles ne sont pas marquées comme brouillons sur le site public.
+Treize offres sont publiées, en francs suisses (CHF) :
 
-Les liens de paiement Stripe ne sont pas encore en réel. Les emplacements sont dans `index.html` : commentaire `STRIPE_PAYMENT_LINKS` et attributs `data-stripe-payment-link` sur chaque offre (non visibles).
+- **Dix offres payables en ligne**, par carte, via un lien de paiement Stripe (mode réel). Le travail démarre après réception du paiement et de tous les éléments du brief. Les délais sont en jours ouvrables et courent à compter de cette réception, pas du paiement.
+- **Trois offres sur devis**, après validation du brief : Pack 25 visuels réseaux sociaux (290 CHF), site vitrine une page (790 CHF) et audit SEO (290 CHF). Le devis confirme le contenu, le délai et le prix. Les liens de paiement Stripe de ces trois offres existent toujours, mais ne sont plus proposés sur le site.
+
+S’y ajoute une option facturée sur demande par e-mail, sans lien de paiement sur le site : correction des liens du modèle (jusqu’à 3 liens), 39 CHF, 2 jours ouvrables.
+
+Délais des formules à délai fixe (première version) :
+
+- Pack 10 Reels par mois : 7 jours ouvrables après réception des rushs (590 CHF par mois, abonnement)
+- 1 Reel test : 4 jours (49 CHF)
+- 3 Reels de démarrage : 5 jours (139 CHF)
+- Logo simple : 2 jours (79 CHF)
+- 10 visuels réseaux sociaux : 5 jours (129 CHF)
+- Sous-titres FR ou EN d’une vidéo : 2 jours (49 CHF)
+- Fiche Google optimisée (sans SEO local) : 10 jours (129 CHF)
+- Mini-site d’une page : 5 jours (249 CHF)
+- Fiche Google + SEO local (290 CHF) et logo + charte graphique (390 CHF) : délai communiqué dans l’e-mail de brief, avant le début du travail
+
+Les conditions détaillées (livrables, séries de corrections, remboursements) figurent dans `cgv.html` et `remboursement.html`.
+
+## Pages légales
+
+Les pages CGV, remboursement, confidentialité et mentions légales sont des brouillons à faire relire par Didier Jean avant de les considérer comme définitifs. Elles ne sont pas marquées comme brouillons sur le site public.
 
 ## Modifier le site
 
-Les fichiers sources sont statiques (HTML/CSS). Après modification, un envoi sur la branche `main` met le site à jour.
+Les fichiers sources sont statiques (HTML/CSS), en français à la racine et en anglais dans `en/`. Après modification, un envoi sur la branche `main` met le site à jour sur GitHub Pages.
