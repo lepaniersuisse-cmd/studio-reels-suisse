@@ -766,3 +766,35 @@ a:hover { color: var(--storea); }
 @media (min-width: 800px) {
   .demo { grid-template-columns: 1fr minmax(16rem, 20rem); }
 }
+
+/* Petits budgets — compact fixed-price list, same typography as offers */
+.starter {
+  display: grid;
+  gap: 0.3rem 1.5rem;
+  padding: 1.05rem var(--pad);
+}
+.starter + .starter {
+  border-top: 1px solid #cfd5ce;
+}
+.starter h3 {
+  margin: 0;
+  font-family: var(--font-cond);
+  font-weight: 800;
+  font-size: clamp(1.25rem, 2.8vw, 1.7rem);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+.starter__meta {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+@media (min-width: 700px) {
+  .starter {
+    grid-template-columns: 1fr auto;
+    align-items: start;
+  }
+  .starter .price {
+    text-align: right;
+  }
+}
