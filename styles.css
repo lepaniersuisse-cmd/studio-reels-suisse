@@ -736,3 +736,15 @@ a:hover { color: var(--storea); }
   letter-spacing: -0.03em;
   margin: 0 0 0.8rem;
 }
+
+.nav a.lang-switch {
+  font-weight: 700;
+  font-size: 0.85em;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.55rem;
+  border: 1.5px solid currentColor;
+  border-radius: 4px;
+  color: var(--encre);
+  text-decoration: none;
+}
+.nav a.lang-switch:hover { text-decoration: none; background: rgba(20, 36, 30, 0.08); }
