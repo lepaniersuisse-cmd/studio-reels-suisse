@@ -798,3 +798,11 @@ a:hover { color: var(--storea); }
     text-align: right;
   }
 }
+.starter__scope {
+  margin: 0.4rem 0 0;
+  max-width: 42rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
