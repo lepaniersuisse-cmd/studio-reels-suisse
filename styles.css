@@ -257,6 +257,34 @@ a:hover { color: var(--storea); }
   margin-top: 1.5rem;
 }
 
+.btn--ghost-ink {
+  background: transparent;
+  color: var(--encre);
+  border-color: var(--encre);
+}
+
+.btn--ghost-ink:hover {
+  background: var(--encre);
+  color: #fff;
+  border-color: var(--encre);
+}
+
+.offer-actions {
+  margin-top: 1rem;
+}
+
+.offer-actions .btn-row {
+  margin-top: 0;
+}
+
+.pay-note {
+  margin: 0.6rem 0 0;
+  max-width: 40rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
 /* Hero */
 .hero {
   background: var(--sapin-profond);
@@ -804,5 +832,9 @@ a:hover { color: var(--storea); }
   color: var(--muted);
   font-size: 0.95rem;
   line-height: 1.4;
+}
+
+.starter .offer-actions {
+  grid-column: 1 / -1;
 }
 
