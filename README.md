@@ -8,11 +8,11 @@ Site vitrine (français et anglais) de Studio Reels Suisse, à Tavannes, Suisse.
 
 ## Offres
 
-Quatorze offres sont publiées, en francs suisses (CHF) :
+Quinze offres sont publiées, en francs suisses (CHF) :
 
 - **Dix offres payables en ligne**, par carte, via un lien de paiement Stripe (mode réel). Le travail démarre après réception du paiement et de tous les éléments du brief. Les délais sont en jours ouvrables et courent à compter de cette réception, pas du paiement.
 - **Trois offres sur devis**, après validation du brief : Pack 25 visuels réseaux sociaux (290 CHF), site vitrine une page (790 CHF) et audit SEO (290 CHF). Le devis confirme le contenu, le délai et le prix. Les liens de paiement Stripe de ces trois offres existent toujours, mais ne sont plus proposés sur le site.
-- **Une offre facturée sur demande par e-mail**, sans lien de paiement sur le site : Remise en ordre express (jusqu’à 5 corrections de textes de remplissage, liens, adresses e-mail d’exemple, titres de page ou libellés de boutons restés du modèle), 79 CHF, 3 jours ouvrables, une série de corrections. Pas de refonte (aucun changement de design ni de structure, pas de nouveau texte rédigé au-delà du remplacement). Aucun résultat de visites ou de classement promis.
+- **Deux offres facturées sur demande par e-mail**, sans lien de paiement sur le site : Remise en ordre express (jusqu’à 5 corrections de textes de remplissage, liens, adresses e-mail d’exemple, titres de page ou libellés de boutons restés du modèle), 79 CHF, 3 jours ouvrables, une série de corrections — pas de refonte (aucun changement de design ni de structure, pas de nouveau texte rédigé au-delà du remplacement), aucun résultat de visites ou de classement promis ; et le Bilan de visibilité en ligne, 149 CHF, 3 jours ouvrables, rapport PDF en français (voir `audit.html`). Aucun résultat de visites, de classement ou de ventes promis.
 
 S’y ajoute une option facturée sur demande par e-mail, sans lien de paiement sur le site : correction des liens du modèle (jusqu’à 3 liens), 39 CHF, 2 jours ouvrables.
 
@@ -27,6 +27,7 @@ Délais des formules à délai fixe (première version) :
 - Fiche Google optimisée (sans SEO local) : 10 jours (129 CHF)
 - Mini-site d’une page : 5 jours (249 CHF)
 - Remise en ordre express : 3 jours (79 CHF), à compter de la réception des accès et des contenus corrects
+- Bilan de visibilité en ligne : 3 jours (149 CHF), à compter de la réception du paiement et de tous les éléments du formulaire
 - Fiche Google + SEO local (290 CHF) et logo + charte graphique (390 CHF) : délai communiqué dans l’e-mail de brief, avant le début du travail
 
 Les conditions détaillées (livrables, séries de corrections, remboursements) figurent dans `cgv.html` et `remboursement.html`.
@@ -46,4 +47,5 @@ Les fichiers sources sont statiques (HTML/CSS), en français à la racine et en 
 - `faq.html` et `en/faq.html` : questions et réponses construites uniquement à partir du site, des CGV et de la politique de remboursement (balisage FAQPage).
 - `llms.txt` résume les offres pour les moteurs de réponse IA ; en cas de divergence, `cgv.html` fait foi.
 - `sitemap.xml` avec `lastmod` et alternatives de langue. Aucun outil de statistiques n’est installé : tous les compteurs gratuits demandent un compte.
-- À chaque changement de prix ou de délai, mettre à jour ensemble : `index.html`, `en/index.html`, `cgv.html`, `en/cgv.html`, `faq.html`, `en/faq.html`, `llms.txt`.
+- À chaque changement de prix ou de délai, mettre à jour ensemble : `index.html`, `en/index.html`, `audit.html`, `en/audit.html`, `cgv.html`, `en/cgv.html`, `faq.html`, `en/faq.html`, `llms.txt`.
+- L’exemple de bilan publié est `exemple-audit.pdf` (commerce anonyme). Ne jamais publier un rapport nominatif.

@@ -84,4 +84,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/faq.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/faq.html"/>
   </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/audit.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/audit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/audit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/audit.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/audit.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/audit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/audit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/audit.html"/>
+  </url>
 </urlset>
