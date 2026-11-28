@@ -1,0 +1,38 @@
+# Studio Reels Suisse
+
+> Studio Reels Suisse est une entreprise individuelle exploitée par Didier Jean, à Tavannes (Suisse). Le studio monte et sous-titre des vidéos courtes verticales (Reels, TikTok, Shorts) pour des commerces locaux, en Suisse et ailleurs, à partir des vidéos et photos du client. Il propose aussi une fiche Google Business, des visuels pour les réseaux sociaux, un site d'une page, un logo avec charte graphique et un audit SEO. Aucun résultat de vues, de classement ou de ventes n'est promis. Prix en francs suisses (CHF). Les délais sont en jours ouvrables, à compter de la réception de tous les éléments du brief. Paiement à l'avance par carte via Stripe pour les formules payables en ligne ; pas d'essai gratuit.
+
+Contact : lepaniersuisse@gmail.com — Rue H.-F. Sandoz 26, 2710 Tavannes, Suisse.
+English version of this site: https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/
+
+## Offres de départ (Reels)
+
+- 1 Reel test : 49 CHF, paiement unique. Une vidéo verticale 9:16 (1080×1920) de 45 secondes au maximum, montée à partir de 3 minutes de rushes au maximum, musique libre de droits avec note de licence, sous-titres incrustés (FR, EN ou DE) et fichier SRT. Première version en 4 jours ouvrables, 1 série de corrections.
+- 3 Reels de démarrage : 139 CHF, paiement unique. Première version en 5 jours ouvrables, 2 séries de corrections pour l'ensemble.
+- Pack 10 Reels par mois : 590 CHF par mois, abonnement résiliable à la fin de la période payée. 10 vidéos verticales de 15 à 45 secondes, sous-titres FR ou EN, musique libre de droits, 2 séries de corrections par vidéo, livraison sous 7 jours ouvrables après réception des rushes.
+
+## Autres offres
+
+- Sous-titres FR ou EN d'une vidéo : 49 CHF, 2 jours ouvrables.
+- Logo simple : 79 CHF, 2 jours ouvrables.
+- 10 visuels réseaux sociaux : 129 CHF, 5 jours ouvrables.
+- Fiche Google optimisée (sans SEO local) : 129 CHF, 10 jours ouvrables.
+- Mini-site d'une page : 249 CHF, 5 jours ouvrables.
+- Fiche Google + SEO local : 290 CHF (sans garantie de classement), délai communiqué dans l'e-mail de brief.
+- Logo + charte graphique : 390 CHF, délai communiqué dans l'e-mail de brief.
+- Pack 25 visuels réseaux sociaux : 290 CHF, sur devis après validation du brief.
+- Site vitrine une page : 790 CHF, sur devis après validation du brief.
+- Audit SEO : 290 CHF, sur devis après validation du brief.
+- Remise en ordre express (jusqu'à 5 corrections) : 79 CHF, facturée sur demande par e-mail, 3 jours ouvrables.
+- Option correction des liens du modèle (jusqu'à 3 liens) : 39 CHF, facturée sur demande par e-mail, 2 jours ouvrables.
+
+## Pages
+
+- [Accueil et offres](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/): résumé, exemple de montage (sur un café fictif, pas un travail client), toutes les offres
+- [Questions fréquentes](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/faq.html): prix, délais, corrections, paiement, remboursement
+- [Conditions générales de vente](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/cgv.html): référence pour les prix, délais et contenus
+- [Remboursement et annulation](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/remboursement.html)
+- [Confidentialité](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/confidentialite.html)
+- [Mentions légales](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/mentions-legales.html)
+
+En cas de divergence, les conditions générales de vente (cgv.html) font foi.

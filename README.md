@@ -38,3 +38,12 @@ Les pages CGV, remboursement, confidentialité et mentions légales sont des bro
 ## Modifier le site
 
 Les fichiers sources sont statiques (HTML/CSS), en français à la racine et en anglais dans `en/`. Après modification, un envoi sur la branche `main` met le site à jour sur GitHub Pages.
+
+## SEO et GEO
+
+- Chaque page a un titre, une description, un lien canonique, des balises Open Graph et Twitter propres ; la page 404 est en `noindex`.
+- L’accueil (FR et EN) a un seul `h1`, un bloc « en bref » (qui, quoi, pour qui, où, prix, délai) et des données structurées JSON-LD (ProfessionalService, offres avec les prix du site, WebSite, WebPage). Aucune note ni avis inventé.
+- `faq.html` et `en/faq.html` : questions et réponses construites uniquement à partir du site, des CGV et de la politique de remboursement (balisage FAQPage).
+- `llms.txt` résume les offres pour les moteurs de réponse IA ; en cas de divergence, `cgv.html` fait foi.
+- `sitemap.xml` avec `lastmod` et alternatives de langue. Aucun outil de statistiques n’est installé : tous les compteurs gratuits demandent un compte.
+- À chaque changement de prix ou de délai, mettre à jour ensemble : `index.html`, `en/index.html`, `cgv.html`, `en/cgv.html`, `faq.html`, `en/faq.html`, `llms.txt`.

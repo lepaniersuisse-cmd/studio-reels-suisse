@@ -1,13 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/</loc></url>
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/cgv.html</loc></url>
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/remboursement.html</loc></url>
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/confidentialite.html</loc></url>
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/mentions-legales.html</loc></url>
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/</loc></url>
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/cgv.html</loc></url>
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/remboursement.html</loc></url>
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/confidentialite.html</loc></url>
-  <url><loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/mentions-legales.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/cgv.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/cgv.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/cgv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/cgv.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/cgv.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/cgv.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/cgv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/cgv.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/remboursement.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/remboursement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/remboursement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/remboursement.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/remboursement.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/remboursement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/remboursement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/remboursement.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/confidentialite.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/confidentialite.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/confidentialite.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/confidentialite.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/mentions-legales.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/mentions-legales.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/mentions-legales.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/mentions-legales.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/faq.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/faq.html"/>
+  </url>
+  <url>
+    <loc>https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/faq.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lepaniersuisse-cmd.github.io/studio-reels-suisse/faq.html"/>
+  </url>
 </urlset>
