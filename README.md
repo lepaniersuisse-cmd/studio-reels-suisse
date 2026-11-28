@@ -8,10 +8,11 @@ Site vitrine (français et anglais) de Studio Reels Suisse, à Tavannes, Suisse.
 
 ## Offres
 
-Treize offres sont publiées, en francs suisses (CHF) :
+Quatorze offres sont publiées, en francs suisses (CHF) :
 
 - **Dix offres payables en ligne**, par carte, via un lien de paiement Stripe (mode réel). Le travail démarre après réception du paiement et de tous les éléments du brief. Les délais sont en jours ouvrables et courent à compter de cette réception, pas du paiement.
 - **Trois offres sur devis**, après validation du brief : Pack 25 visuels réseaux sociaux (290 CHF), site vitrine une page (790 CHF) et audit SEO (290 CHF). Le devis confirme le contenu, le délai et le prix. Les liens de paiement Stripe de ces trois offres existent toujours, mais ne sont plus proposés sur le site.
+- **Une offre facturée sur demande par e-mail**, sans lien de paiement sur le site : Remise en ordre express (jusqu’à 5 corrections de textes de remplissage, liens, adresses e-mail d’exemple, titres de page ou libellés de boutons restés du modèle), 79 CHF, 3 jours ouvrables, une série de corrections. Pas de refonte (aucun changement de design ni de structure, pas de nouveau texte rédigé au-delà du remplacement). Aucun résultat de visites ou de classement promis.
 
 S’y ajoute une option facturée sur demande par e-mail, sans lien de paiement sur le site : correction des liens du modèle (jusqu’à 3 liens), 39 CHF, 2 jours ouvrables.
 
@@ -25,6 +26,7 @@ Délais des formules à délai fixe (première version) :
 - Sous-titres FR ou EN d’une vidéo : 2 jours (49 CHF)
 - Fiche Google optimisée (sans SEO local) : 10 jours (129 CHF)
 - Mini-site d’une page : 5 jours (249 CHF)
+- Remise en ordre express : 3 jours (79 CHF), à compter de la réception des accès et des contenus corrects
 - Fiche Google + SEO local (290 CHF) et logo + charte graphique (390 CHF) : délai communiqué dans l’e-mail de brief, avant le début du travail
 
 Les conditions détaillées (livrables, séries de corrections, remboursements) figurent dans `cgv.html` et `remboursement.html`.
