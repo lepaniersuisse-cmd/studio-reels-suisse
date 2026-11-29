@@ -49,4 +49,4 @@ Les fichiers sources sont statiques (HTML/CSS), en français à la racine et en 
 - `llms.txt` résume les offres pour les moteurs de réponse IA ; en cas de divergence, `cgv.html` fait foi.
 - `sitemap.xml` avec `lastmod` et alternatives de langue. Aucun outil de statistiques n’est installé : tous les compteurs gratuits demandent un compte.
 - À chaque changement de prix ou de délai, mettre à jour ensemble : `index.html`, `en/index.html`, `audit.html`, `en/audit.html`, `cgv.html`, `en/cgv.html`, `faq.html`, `en/faq.html`, `llms.txt`.
-- L’exemple de bilan publié est `exemple-audit.pdf` (commerce anonyme). Ne jamais publier un rapport nominatif.
+- L’exemple de bilan publié est `exemple-audit.pdf` (exemple fictif réalisé par le studio). Ne jamais publier un rapport nominatif.

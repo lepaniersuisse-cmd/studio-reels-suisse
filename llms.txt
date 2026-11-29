@@ -7,9 +7,9 @@ English version of this site: https://lepaniersuisse-cmd.github.io/studio-reels-
 
 ## Offres de départ (Reels)
 
-- 1 Reel test : 49 CHF, paiement unique. Une vidéo verticale 9:16 (1080×1920) de 45 secondes au maximum, montée à partir de 3 minutes de rushes au maximum, musique libre de droits avec note de licence, sous-titres incrustés (FR, EN ou DE) et fichier SRT. Première version en 4 jours ouvrables, 1 série de corrections.
+- 1 Reel test : 49 CHF, paiement unique. Une vidéo verticale 9:16 (1080×1920) de 45 secondes au maximum, montée à partir de 3 minutes de rushes au maximum, musique libre de droits avec note de licence, sous-titres incrustés en français. L’anglais, l’allemand et le portugais du Brésil sont possibles sur devis ; le délai est confirmé dans le devis, au moins 4 jours ouvrables. L’italien n’est pas proposé. et fichier SRT. Première version en 4 jours ouvrables, 1 série de corrections.
 - 3 Reels de démarrage : 139 CHF, paiement unique. Première version en 5 jours ouvrables, 2 séries de corrections pour l'ensemble.
-- Pack 10 Reels par mois : 590 CHF par mois, abonnement résiliable à la fin de la période payée. 10 vidéos verticales de 15 à 45 secondes, sous-titres FR ou EN, musique libre de droits, 2 séries de corrections par vidéo, livraison sous 7 jours ouvrables après réception des rushes.
+- Pack 10 Reels par mois : 590 CHF par mois, abonnement résiliable à la fin de la période payée. 10 vidéos verticales de 15 à 45 secondes, sous-titres en français inclus. L’anglais, l’allemand et le portugais du Brésil sont possibles sur devis ; le délai est confirmé dans le devis, au moins 4 jours ouvrables. L’italien n’est pas proposé.  musique libre de droits, 2 séries de corrections par vidéo, livraison sous 7 jours ouvrables après réception des rushes.
 
 ## Autres offres
 
@@ -25,12 +25,12 @@ English version of this site: https://lepaniersuisse-cmd.github.io/studio-reels-
 - Audit SEO : 290 CHF, sur devis après validation du brief.
 - Remise en ordre express (jusqu'à 5 corrections) : 79 CHF, facturée sur demande par e-mail, 3 jours ouvrables.
 - Option correction des liens du modèle (jusqu'à 3 liens) : 39 CHF, facturée sur demande par e-mail, 2 jours ouvrables.
-- Bilan de visibilité en ligne : 149 CHF, facturé sur demande par e-mail, 3 jours ouvrables. Rapport PDF en français : résumé d'une page, feux vert / orange / rouge, fiche Google, site, vidéos et réseaux, 3 à 6 commerces voisins, 8 à 12 actions avec temps et coût, 3 idées de Reels. Aucun résultat promis. Exemple anonyme : https://lepaniersuisse-cmd.github.io/studio-reels-suisse/exemple-audit.pdf
+- Bilan de visibilité en ligne : 149 CHF, facturé sur demande par e-mail (lien de paiement Stripe unique par commande), 3 jours ouvrables. Rapport PDF en français : résumé d'une page, feux vert / orange / rouge, fiche Google, site, vidéos et réseaux, 3 à 6 commerces voisins, 8 à 12 actions avec temps et coût, 3 idées de Reels. Aucun résultat promis. Exemple fictif réalisé par le studio : https://lepaniersuisse-cmd.github.io/studio-reels-suisse/exemple-audit.pdf
 
 ## Pages
 
 - [Accueil et offres](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/): résumé, exemple de montage (sur un café fictif, pas un travail client), toutes les offres
-- [Bilan de visibilité en ligne](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/audit.html): offre à 149 CHF, 3 jours ouvrables ; exemple de rapport (PDF, commerce anonyme)
+- [Bilan de visibilité en ligne](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/audit.html): offre à 149 CHF, 3 jours ouvrables ; exemple de rapport (PDF, exemple fictif réalisé par le studio)
 - [Questions fréquentes](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/faq.html): prix, délais, corrections, paiement, remboursement
 - [Conditions générales de vente](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/cgv.html): référence pour les prix, délais et contenus
 - [Remboursement et annulation](https://lepaniersuisse-cmd.github.io/studio-reels-suisse/remboursement.html)
