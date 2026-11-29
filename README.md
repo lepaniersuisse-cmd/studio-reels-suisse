@@ -23,7 +23,8 @@ Délais des formules à délai fixe (première version) :
 - 3 Reels de démarrage : 5 jours (139 CHF)
 - Logo simple : 2 jours (79 CHF)
 - 10 visuels réseaux sociaux : 5 jours (129 CHF)
-- Sous-titres FR ou EN d’une vidéo : 2 jours (49 CHF)
+- Sous-titres français d’une vidéo : 2 jours (49 CHF)
+- Autres langues de sous-titrage (anglais, allemand, portugais du Brésil) : sur devis, délai confirmé dans le devis, au moins 4 jours ouvrables. L’italien n’est pas proposé.
 - Fiche Google optimisée (sans SEO local) : 10 jours (129 CHF)
 - Mini-site d’une page : 5 jours (249 CHF)
 - Remise en ordre express : 3 jours (79 CHF), à compter de la réception des accès et des contenus corrects
