@@ -874,3 +874,20 @@ a:hover { color: var(--storea); }
   letter-spacing: 0;
   line-height: 1.3;
 }
+
+/* Miniatures YouTube — exemples fictifs */
+.thumbs { display: grid; gap: 1rem; grid-template-columns: 1fr; margin: 1.5rem 0 0.75rem; }
+.thumbs__item { margin: 0; }
+.thumbs__item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #c4a14a;
+  border-radius: 0.75rem;
+  background: var(--sapin-profond);
+}
+.thumbs__item figcaption { margin-top: 0.45rem; font-size: 0.9rem; color: var(--muted); }
+.thumbs__note { margin-bottom: 1.25rem; }
+@media (min-width: 640px) { .thumbs { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .thumbs { grid-template-columns: repeat(4, 1fr); } }

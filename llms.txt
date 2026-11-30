@@ -1,6 +1,6 @@
 # Studio Reels Suisse
 
-> Studio Reels Suisse est une entreprise individuelle exploitée par Didier Jean, à Tavannes (Suisse). Le studio monte et sous-titre des vidéos courtes verticales (Reels, TikTok, Shorts) pour des commerces locaux, en Suisse et ailleurs, à partir des vidéos et photos du client. Il propose aussi une fiche Google Business, des visuels pour les réseaux sociaux, un site d'une page, un logo avec charte graphique, un audit SEO et un bilan de visibilité en ligne. Aucun résultat de vues, de classement ou de ventes n'est promis. Prix en francs suisses (CHF). Les délais sont en jours ouvrables, à compter de la réception de tous les éléments du brief. Paiement à l'avance par carte via Stripe pour les formules payables en ligne. La Remise en ordre express, l'option de correction des liens et le Bilan de visibilité en ligne sont facturés sur demande par e-mail, payables à l'avance. Pas d'essai gratuit sur une commande.
+> Studio Reels Suisse est une entreprise individuelle exploitée par Didier Jean, à Tavannes (Suisse). Le studio monte et sous-titre des vidéos courtes verticales (Reels, TikTok, Shorts) pour des commerces locaux, en Suisse et ailleurs, à partir des vidéos et photos du client. Il propose aussi une fiche Google Business, des visuels pour les réseaux sociaux, un site d'une page, un logo avec charte graphique, un audit SEO, un bilan de visibilité en ligne et des miniatures YouTube. Aucun résultat de vues, de classement ou de ventes n'est promis. Prix en francs suisses (CHF). Les délais sont en jours ouvrables, à compter de la réception de tous les éléments du brief. Paiement à l'avance par carte via Stripe pour les formules payables en ligne. La Remise en ordre express, l'option de correction des liens et le Bilan de visibilité en ligne sont facturés sur demande par e-mail, payables à l'avance. Pas d'essai gratuit sur une commande.
 
 Contact : lepaniersuisse@gmail.com — Rue H.-F. Sandoz 26, 2710 Tavannes, Suisse.
 English version of this site: https://lepaniersuisse-cmd.github.io/studio-reels-suisse/en/
@@ -26,6 +26,14 @@ English version of this site: https://lepaniersuisse-cmd.github.io/studio-reels-
 - Remise en ordre express (jusqu'à 5 corrections) : 79 CHF, facturée sur demande par e-mail, 3 jours ouvrables.
 - Option correction des liens du modèle (jusqu'à 3 liens) : 39 CHF, facturée sur demande par e-mail, 2 jours ouvrables.
 - Bilan de visibilité en ligne : 149 CHF, facturé sur demande par e-mail (lien de paiement Stripe unique par commande), 3 jours ouvrables. Rapport PDF en français : résumé d'une page, feux vert / orange / rouge, fiche Google, site, vidéos et réseaux, 3 à 6 commerces voisins, 8 à 12 actions avec temps et coût, 3 idées de Reels. Aucun résultat promis. Exemple fictif réalisé par le studio : https://lepaniersuisse-cmd.github.io/studio-reels-suisse/exemple-audit.pdf
+
+## Miniatures YouTube
+
+Réalisées par le studio à partir des vraies photos du client ou d'images de sa vidéo. Formats livrés : 1280×720 et 3840×2160, JPG ou PNG. Aucun taux de clic ni nombre de vues promis ; seul le test A/B de YouTube Studio (« Tester et comparer ») mesure l'effet d'une miniature. Exemples fictifs (images générées par IA) sur la page d'accueil, section Miniatures. Mode de commande : commande par e-mail pour le moment, lien de paiement Stripe unique par commande, payable à l'avance.
+
+- 1 miniature YouTube : 29 CHF, paiement unique. 1 concept, 1 série de corrections, première version en 3 jours ouvrables.
+- Pack test A/B, 3 versions pour une vidéo : 69 CHF, paiement unique. 3 versions différentes, 1 série de corrections pour l'ensemble, livrées en 3 jours ouvrables.
+- 10 miniatures YouTube par mois : 199 CHF par mois, abonnement résiliable à la fin de la période payée. 1 série de corrections par miniature, chaque miniature livrée en 3 jours ouvrables après réception de ses éléments (jusqu'à 3 en cours en même temps), miniatures non demandées non reportées.
 
 ## Pages
 
