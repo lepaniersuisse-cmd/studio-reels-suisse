@@ -29,7 +29,7 @@ English version of this site: https://lepaniersuisse-cmd.github.io/studio-reels-
 
 ## Miniatures YouTube
 
-Réalisées par le studio à partir des vraies photos du client ou d'images de sa vidéo. Formats livrés : 1280×720 et 3840×2160, JPG ou PNG. Aucun taux de clic ni nombre de vues promis ; seul le test A/B de YouTube Studio (« Tester et comparer ») mesure l'effet d'une miniature. Exemples fictifs (images générées par IA) sur la page d'accueil, section Miniatures. Mode de commande : commande par e-mail pour le moment, lien de paiement Stripe unique par commande, payable à l'avance.
+Réalisées par le studio à partir des vraies photos du client ou d'images de sa vidéo. Formats livrés : 1280×720 et 3840×2160, JPG ou PNG. Aucun taux de clic ni nombre de vues promis ; seul le test A/B de YouTube Studio (« Tester et comparer ») mesure l'effet d'une miniature. Exemples fictifs (images générées par IA) sur la page d'accueil, section Miniatures. Mode de commande : paiement en ligne par carte via Stripe.
 
 - 1 miniature YouTube : 29 CHF, paiement unique. 1 concept, 1 série de corrections, première version en 3 jours ouvrables.
 - Pack test A/B, 3 versions pour une vidéo : 69 CHF, paiement unique. 3 versions différentes, 1 série de corrections pour l'ensemble, livrées en 3 jours ouvrables.

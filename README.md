@@ -10,11 +10,11 @@ Site vitrine (français et anglais) de Studio Reels Suisse, à Tavannes, Suisse.
 
 Dix-huit offres sont publiées, en francs suisses (CHF) :
 
-- **Dix offres payables en ligne**, par carte, via un lien de paiement Stripe (mode réel). Le travail démarre après réception du paiement et de tous les éléments du brief. Les délais sont en jours ouvrables et courent à compter de cette réception, pas du paiement.
+- **Treize offres payables en ligne** (dont les trois miniatures YouTube), par carte, via un lien de paiement Stripe (mode réel). Le travail démarre après réception du paiement et de tous les éléments du brief. Les délais sont en jours ouvrables et courent à compter de cette réception, pas du paiement.
 - **Trois offres sur devis**, après validation du brief : Pack 25 visuels réseaux sociaux (290 CHF), site vitrine une page (790 CHF) et audit SEO (290 CHF). Le devis confirme le contenu, le délai et le prix. Les liens de paiement Stripe de ces trois offres existent toujours, mais ne sont plus proposés sur le site.
 - **Deux offres facturées sur demande par e-mail**, sans lien de paiement sur le site : Remise en ordre express (jusqu’à 5 corrections de textes de remplissage, liens, adresses e-mail d’exemple, titres de page ou libellés de boutons restés du modèle), 79 CHF, 3 jours ouvrables, une série de corrections — pas de refonte (aucun changement de design ni de structure, pas de nouveau texte rédigé au-delà du remplacement), aucun résultat de visites ou de classement promis ; et le Bilan de visibilité en ligne, 149 CHF, 3 jours ouvrables, rapport PDF en français (voir `audit.html`). Aucun résultat de visites, de classement ou de ventes promis.
 <!--mini:readme-->
-- **Trois offres de miniatures YouTube**, commandées pour le moment par e-mail (lien de paiement Stripe unique par commande, payable à l'avance), en attendant leurs Payment Links : 1 miniature 29 CHF, pack test A/B (3 versions) 69 CHF, 10 miniatures par mois 199 CHF (abonnement). Script d'intégration : `/workspace/studio-reels-miniatures/site-integration/apply.py`.
+- **Miniatures YouTube** (payables en ligne) : 1 miniature 29 CHF, pack test A/B (3 versions) 69 CHF, 10 miniatures par mois 199 CHF (abonnement). Script d'intégration : `/workspace/studio-reels-miniatures/site-integration/apply.py`.
 <!--/mini:readme-->
 S’y ajoute une option facturée sur demande par e-mail, sans lien de paiement sur le site : correction des liens du modèle (jusqu’à 3 liens), 39 CHF, 2 jours ouvrables.
 
